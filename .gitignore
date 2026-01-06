@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# SSIS
+*.ispac
+
+# SQL Server
+*.mdf
+*.ldf
+
+# Power BI temporales
+*.pbix~
